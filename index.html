@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prudhvi Kumar Reddy — Frontend Developer & CSE Student. Building intuitive web experiences with a keen interest in AI, ML, and Cybersecurity." />
+  <meta property="og:title" content="Prudhvi Kumar Reddy · Frontend Developer" />
+  <meta property="og:description" content="CSE student at AMC Engineering College, Bengaluru. Frontend developer with projects in AI/ML." />
+  <meta property="og:type" content="website" />
+  <title>Prudhvi Kumar Reddy · Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="port">
+
+    <!-- NAV -->
+    <nav class="nav">
+      <span class="nav-logo">Prudhvi.</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="ti ti-menu-2"></i>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#projects" onclick="closeMobile()">Projects</a>
+      <a href="#skills" onclick="closeMobile()">Skills</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="about">
+      <div class="hero-left">
+        <div class="role-pill">
+          <span class="status-dot"></span>
+          Open to opportunities
+        </div>
+        <h1 class="hero-name">Prudhvi<br><span class="accent">Kumar</span> Reddy</h1>
+        <p class="hero-tagline">Frontend developer and CSE student who builds intuitive web experiences — with a keen interest in AI, ML, and cybersecurity.</p>
+        <div class="hero-cta">
+          <a href="https://github.com/Prudhvi801" class="btn-primary" target="_blank" rel="noopener">
+            <i class="ti ti-brand-github"></i> View GitHub
+          </a>
+          <a href="mailto:rubyprudhvi@gmail.com" class="btn-secondary">
+            <i class="ti ti-mail"></i> Get in touch
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-initials">PK</div>
+        <div class="hero-card-name">Dommithi Prudhvi Kumar Reddy</div>
+        <div class="hero-card-sub">B.E. CSE · AMC Engineering College, Bengaluru</div>
+        <div class="stat-row">
+          <div class="stat-box">
+            <div class="stat-num">8.77</div>
+            <div class="stat-label">Current CGPA</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">2</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">93.5<span class="stat-unit">%</span></div>
+            <div class="stat-label">Class XII</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <a class="contact-item" href="mailto:rubyprudhvi@gmail.com">
+            <i class="ti ti-mail"></i> rubyprudhvi@gmail.com
+          </a>
+          <a class="contact-item" href="tel:+918688519650">
+            <i class="ti ti-phone"></i> +91 8688 519 650
+          </a>
+          <a class="contact-item" href="https://github.com/Prudhvi801" target="_blank" rel="noopener">
+            <i class="ti ti-brand-github"></i> github.com/Prudhvi801
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills-section" id="skills">
+      <div class="section-label">Technical skills</div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-brand-html5"></i></div>
+          <div class="skill-name">HTML5</div>
+          <div class="skill-type">Markup</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-brand-css3"></i></div>
+          <div class="skill-name">CSS3</div>
+          <div class="skill-type">Styling</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-brand-javascript"></i></div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-type">Web Development</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-brand-react"></i></div>
+          <div class="skill-name">React</div>
+          <div class="skill-type">UI Framework</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-server"></i></div>
+          <div class="skill-name">Node.js</div>
+          <div class="skill-type">Backend</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-brand-python"></i></div>
+          <div class="skill-name">Python</div>
+          <div class="skill-type">Language</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-coffee"></i></div>
+          <div class="skill-name">Java</div>
+          <div class="skill-type">Language</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-database"></i></div>
+          <div class="skill-name">MySQL · MongoDB</div>
+          <div class="skill-type">Databases</div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="ti ti-brand-git"></i></div>
+          <div class="skill-name">Git · GitHub</div>
+          <div class="skill-type">Version Control</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects-section" id="projects">
+      <div class="section-label">Projects</div>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <span class="project-badge badge-ongoing">In Progress</span>
+          <div class="project-title">Explainable GNN for Anti-Money Laundering</div>
+          <p class="project-desc">Hybrid Graph Neural Network model detecting money laundering patterns in Ethereum-like networks. Modelled blockchain transactions as graphs with wallets as nodes and transactions as edges. Integrated GNNExplainer and SHAP for interpretable AI predictions.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">GNN</span>
+            <span class="tech-tag">SHAP</span>
+            <span class="tech-tag">Machine Learning</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <span class="project-badge badge-done">Completed · 2025</span>
+          <div class="project-title">AI Fitness Tracker with Pose Estimation</div>
+          <p class="project-desc">Real-time fitness tracking system using computer vision to count reps of exercises and evaluate yoga posture accuracy. Implemented live feedback on form quality using keypoint tracking via MediaPipe and OpenCV.</p>
+          <div class="tech-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">OpenCV</span>
+            <span class="tech-tag">MediaPipe</span>
+            <span class="tech-tag">Machine Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="edu-section">
+      <div class="section-label">Education</div>
+      <div class="edu-list">
+        <div class="edu-item edu-top">
+          <div class="edu-icon"><i class="ti ti-building-community"></i></div>
+          <div class="edu-info">
+            <div class="edu-name">AMC Engineering College, Bengaluru</div>
+            <div class="edu-deg">B.E. in Computer Science & Engineering · 2023 – Present</div>
+          </div>
+          <div class="edu-score">
+            <div class="edu-score-num">8.77</div>
+            <div class="edu-score-label">CGPA</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-icon"><i class="ti ti-school"></i></div>
+          <div class="edu-info">
+            <div class="edu-name">Nagarjuna P.U. College, Chikkaballapur</div>
+            <div class="edu-deg">Class XII · 2021 – 2023</div>
+          </div>
+          <div class="edu-score">
+            <div class="edu-score-num">93.5<span class="stat-unit">%</span></div>
+            <div class="edu-score-label">Percentage</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-icon"><i class="ti ti-book"></i></div>
+          <div class="edu-info">
+            <div class="edu-name">Keshava Reddy E.M. High School, Madanapalle</div>
+            <div class="edu-deg">Class X · 2021</div>
+          </div>
+          <div class="edu-score">
+            <div class="edu-score-num">96.5<span class="stat-unit">%</span></div>
+            <div class="edu-score-label">Percentage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certs-section">
+      <div class="section-label">Certifications</div>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="ti ti-certificate"></i></div>
+          <div class="cert-info">
+            <div class="cert-name">Industry 4.0 &amp; Industrial IoT</div>
+            <div class="cert-issuer">IIT · NPTEL Online Certification · 2024</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon cert-icon-shield"><i class="ti ti-shield-check"></i></div>
+          <div class="cert-info">
+            <div class="cert-name">Introduction to Cyber Security</div>
+            <div class="cert-issuer">Infosys Springboard · 2024</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon cert-icon-db"><i class="ti ti-database"></i></div>
+          <div class="cert-info">
+            <div class="cert-name">Introduction to MongoDB (For Students)</div>
+            <div class="cert-issuer">MongoDB, Inc. · 2025</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer class="footer" id="contact">
+      <div class="footer-left">
+        <span>Built with passion · Bengaluru, India</span>
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://github.com/Prudhvi801" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="ti ti-brand-github"></i>
+        </a>
+        <a class="footer-link" href="mailto:rubyprudhvi@gmail.com" aria-label="Send email">
+          <i class="ti ti-mail"></i>
+        </a>
+        <a class="footer-link" href="tel:+918688519650" aria-label="Call">
+          <i class="ti ti-phone"></i>
+        </a>
+      </div>
+    </footer>
+
+  </div><!-- end .port -->
+
+  <script src="script.js"></script>
+</body>
+</html>
